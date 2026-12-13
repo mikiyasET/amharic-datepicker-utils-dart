@@ -8,6 +8,8 @@ Add new entries under **[Unreleased]** as you make changes.
 
 ## [Unreleased]
 
+## [1.1.4] - 2026-12-13
+
 ### Changed
 - The package has its own repository, [mikiyasET/amharic-datepicker-utils-dart](https://github.com/mikiyasET/amharic-datepicker-utils-dart), and is published by the verified publisher codeabay.com.
 

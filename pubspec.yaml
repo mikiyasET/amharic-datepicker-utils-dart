@@ -3,7 +3,7 @@ description: >-
   Ethiopian (Amharic) calendar utilities in pure Dart: Ethiopian ↔ Gregorian
   conversion, the Ethiopian clock and its time periods, Ge'ez numerals,
   formatting, parsing and date math. Zero dependencies.
-version: 1.1.3
+version: 1.1.4
 homepage: https://github.com/mikiyasET/amharic-datepicker-utils-dart
 repository: https://github.com/mikiyasET/amharic-datepicker-utils-dart
 issue_tracker: https://github.com/mikiyasET/amharic-datepicker-utils-dart/issues
